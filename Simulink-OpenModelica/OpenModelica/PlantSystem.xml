@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Model>
+  <Information
+    name="PlantSystem"
+    id="{8c4e810f-3df3-4a00-8276-176fa3c9f004}"
+    type="OM">
+  </Information>
+
+<Cosimulation
+	session="islsession"
+  starttime="0.0"
+  endtime="4.0"
+  stepsize="0.008">
+</Cosimulation>
+
+<Variables>
+  <Variable name="Received command" id="PIDCommand" connectid="commandnode" causality="input">
+    <Real initialvalue="0.0"/>
+  </Variable>
+  <Variable name="Speed reference" id="SpeedRef" connectid="refspeednode" causality="output">
+    <Real initialvalue="0.0"/>
+  </Variable>
+  <Variable name="Measured speed" id="SpeedSensor" connectid="speednode" causality="output">
+    <Real initialvalue="0.0"/>
+  </Variable>
+</Variables>
+
+</Model>

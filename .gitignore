@@ -1,0 +1,4 @@
+*.code-workspace
+*.log
+Simulink-OpenModelica/Simulink/slprj
+Simulink-OpenModelica/Simulink/*.slxc

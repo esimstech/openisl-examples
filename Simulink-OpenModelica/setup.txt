@@ -1,0 +1,15 @@
+1. Prepare the scripts:
+    - Edit the script "00_env.bat", and update all variables with the right path:
+        - OPENISL_PATH: Path to access the installation folder of OpenISL.
+        - MATLAB_X64_PATH: Path to access the installation folder of Matlab/Simulink.
+        - OPENMODELICA_PATH: Path to access the installation folder of OpenModelica.
+
+2. Open the models within their simulation environment:
+    - Open the "OpenModelica" folder, and double-click on "00_openmodel.bat". Then open the model from the left panel in OpenModelica.
+    - Open the "Simulink" folder, and double-click on "00_openmodel.bat".
+
+3. Run the simulations:
+    - Run each simulation in the order of your choice.
+    - If the co-simulation works, each model will be simulated up to their end time.
+
+Note: in case of errors, log files in each model folder can be used to understand the encountered issues.
